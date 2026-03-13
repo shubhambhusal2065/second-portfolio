@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shubham Bhusal - Portfolio Overview</title>
+    <meta property="og:title" content="Shubham Bhusal" />
+<meta property="og:description" content="Welcome to Shubham Bhusal's- Your
+guide to spiritual insights, transformative events, and uplifting news." />
+<meta property="og:image" content="My pic.jpeg" />
+<meta property="og:url" content="https://www.bhusalshubham.info.np" />
+<meta property="og:type" content="website" />
+
+
+<meta name="description" content="Personal portfolio for Shubham Bhusal,
+BCA student from Butwal" />
+<meta name="author" content="Shubham Bhusal" />
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            margin: 0;
+            font-family: 'Poppins', sans-serif;
+            color: #333;
+            background: linear-gradient(to bottom, #f4f7fa, #e9eff5);
+            line-height: 1.6;
+        }
+        header {
+            text-align: center;
+            padding: 6rem 2rem 4rem;
+            background: #007bff;
+            color: white;
+            clip-path: polygon(0 0, 100% 0, 100% 85%, 0 100%);
+            background: linear-gradient()blue white;
+        }
+        header h1 {
+            font-size: 3.5rem;
+            margin: 0;
+        }
+        header p.tagline {
+            font-size: 1.6rem;
+            margin: 0.5rem 0 1.5rem;
+            opacity: 0.9;
+        }
+        .container {
+            max-width: 1100px;
+            margin: 0 auto;
+            padding: 0 1.5rem;
+        }
+        section {
+            padding: 5rem 0;
+        }
+        h2 {
+            text-align: center;
+            font-size: 2.5rem;
+            margin-bottom: 2.5rem;
+            color: #007bff;
+        }
+        .profile-img {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            border: 8px solid white;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            object-fit: cover;
+            transition: transform 0.4s ease;
+        }
+        .profile-img:hover {
+            transform: scale(1.08) rotate(3deg);
+        }
+        .about-text {
+            max-width: 700px;
+            margin: 2rem auto;
+            text-align: center;
+            font-size: 1.1rem;
+        }
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 2rem;
+        }
+        .project-card {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 8px 25px rgba(0,0,0,0.12);
+            transition: transform 0.4s ease;
+            position: relative;
+            height: 280px;
+        }
+        .project-card:hover {
+            transform: translateY(-12px);
+        }
+        .front, .back {
+            position: absolute;
+            inset: 0;
+            padding: 2rem;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            transition: transform 0.7s ease;
+            backface-visibility: hidden;
+        }
+        .back {
+            background: linear-gradient(135deg, #007bff, #0056b3);
+            color: white;
+            transform: rotateY(180deg);
+        }
+        .project-card:hover .front {
+            transform: rotateY(-180deg);
+        }
+        .project-card:hover .back {
+            transform: rotateY(0);
+        }
+        .skills {
+            margin: 4rem 0;
+        }
+        .skill-bar {
+            margin: 1.5rem 0;
+        }
+        .skill-bar label {
+            display: block;
+            margin-bottom: 0.6rem;
+            font-weight: 600;
+        }
+        .bar {
+            background: #e0e0e0;
+            height: 12px;
+            border-radius: 6px;
+            overflow: hidden;
+        }
+        .progress {
+            height: 100%;
+            background: linear-gradient(to right, #007bff, #00c4ff);
+            width: 0;
+            transition: width 1.5s ease-out;
+        }
+        .social-icons {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 1.8rem;
+            margin: 2rem 0 3rem;
+        }
+        .social-icons a {
+            font-size: 2.2rem;
+            color: #555;
+            transition: all 0.3s ease;
+        }
+        .social-icons a:hover {
+            transform: translateY(-8px) scale(1.15);
+            color: #007bff;
+            text-shadow: 0 0 15px rgba(0,123,255,0.5);
+        }
+        form {
+            max-width: 550px;
+            margin: 0 auto;
+        }
+        input, textarea {
+            width: 100%;
+            padding: 1rem;
+            margin: 0.8rem 0;
+            border: 2px solid #ddd;
+            border-radius: 8px;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+        input:focus, textarea:focus {
+            border-color: #007bff;
+            box-shadow: 0 0 0 4px rgba(0,123,255,0.15);
+            outline: none;
+        }
+        button, .cv-btn {
+            background: #007bff;
+            color: white;
+            padding: 1rem 2rem;
+            border: none;
+            border-radius: 8px;
+            font-size: 1.1rem;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: inline-block;
+        }
+        button:hover, .cv-btn:hover {
+            background: #0056b3;
+            transform: translateY(-3px);
+            box-shadow: 0 8px 20px rgba(0,123,255,0.3);
+        }
+        .cv-btn {
+            background: #28a745;
+            margin-top: 1.5rem;
+        }
+        .cv-btn:hover {
+            background: #218838;
+        }
+        footer {
+            text-align: center;
+            padding: 3rem 1rem;
+            color: #666;
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+
+    <header data-aos="fade-down">
+        <img src="My pic.jpeg" alt="Shubham Bhusal" class="profile-img">
+        <h1>Shubham Bhusal</h1>
+        <p class="tagline">BCA Student | Web Developer | Cloud/Cybersecurity Enthusiast</p>
+    </header>
+
+    <div class="container">
+
+        <!-- About Section -->
+        <section id="about" data-aos="fade-up">
+            <h2>About Me</h2>
+            <div class="about-text">
+                <p>I'm currently pursuing a Bachelor of Computer Applications (BCA) at Butwal Kalika Campus affiliated to Tribhuvan University. Passionate about web development, participating in hackathons, and exploring cloud technologies.</p>
+                <p>I enjoy turning ideas into functional projects — from simple websites to cloud-hosted apps. My current focus includes modern front-end skills and learning basics of AWS. Looking forward to diving deeper into AI/ML and cloud-native development in the near future.</p>
+            </div>
+        </section>
+
+        <!-- Projects & Skills -->
+        <section id="projects" data-aos="fade-up">
+            <h2>Projects & Skills</h2>
+
+            <div class="projects-grid">
+                <div class="project-card" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="front">
+                        <h3>Hackathon Collaboration Tool</h3>
+                        <p>Real-time team workspace built during a university hackathon</p>
+                    </div>
+                    <div class="back">
+                        <h3>Hackathon Project</h3>
+                        <p>2nd place • HTML, CSS, JS, Firebase • Team of 4</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="front">
+                        <h3>Personal Portfolio</h3>
+                        <p>Animated single-page site with custom domain</p>
+                    </div>
+                    <div class="back">
+                        <h3>Portfolio</h3>
+                        <p>HTML + CSS + AOS animations • Deployed via GitHub Pages + Cloudflare</p>
+                    </div>
+                </div>
+
+                <div class="project-card" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="front">
+                        <h3>Static Site on Cloud</h3>
+                        <p>Simple blog-style site hosted on AWS S3</p>
+                    </div>
+                    <div class="back">
+                        <h3>Cloud Project</h3>
+                        <p>AWS S3 + CloudFront • Learned static hosting & CDN basics</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="skills" data-aos="fade-up" data-aos-delay="400">
+                <h3>My Skills</h3>
+                <div class="skill-bar">
+                    <label>HTML & CSS</label>
+                    <div class="bar"><div class="progress" data-width="20%"></div></div>
+                </div>
+                <div class="skill-bar">
+                    <label>JavaScript</label>
+                    <div class="bar"><div class="progress" data-width="1%"></div></div>
+                </div>
+                <div class="skill-bar">
+                    <label>Python</label>
+                    <div class="bar"><div class="progress" data-width="5%"></div></div>
+                </div>
+                <div class="skill-bar">
+                    <label>Cloud Basics (AWS/GitHub)</label>
+                    <div class="bar"><div class="progress" data-width="15%"></div></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" data-aos="fade-up">
+            <h2>Get In Touch</h2>
+
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-github"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+                <a href="mailto:example@email.com"><i class="fas fa-envelope"></i></a>
+            </div>
+
+            <form>
+                <input type="text" placeholder="Your Name" required>
+                <input type="email" placeholder="Your Email" required>
+                <textarea placeholder="Message..." rows="5" required></textarea>
+                <button type="submit">Send Message</button>
+            </form>
+
+            <div style="text-align:center; margin-top:2rem;">
+                <a href="#" class="cv-btn" download>Download CV (PDF)</a>
+            </div>
+        </section>
+
+    </div>
+
+    <footer>
+        © 2026 Shubham Bhusal • Made with ❤️ in Nepal
+    </footer>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.4/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 900,
+            once: true,
+            easing: 'ease-out'
+        });
+
+        // Animate skill bars when in view
+        window.addEventListener('load', () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        document.querySelectorAll('.progress').forEach(bar => {
+                            bar.style.width = bar.dataset.width;
+                        });
+                        observer.disconnect();
+                    }
+                });
+            }, { threshold: 0.1 });
+
+            observer.observe(document.querySelector('.skills'));
+        });
+    </script>
+</body>
+</html>
